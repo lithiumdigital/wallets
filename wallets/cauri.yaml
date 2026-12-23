@@ -53,7 +53,7 @@ features:
     verified_by: []
 
   # Party Specific
-  key_generation_method: "BIP-39 mnemonic generated in the browser; Ed25519 key from the first 32 bytes of the seed; seed encrypted at rest under a key derived from the passkey (WebAuthn PRF)"
+  key_generation_method: "BIP-39 recovery phrase, Ed25519 keys, generated in the browser and protected by the user's passkey"
   key_recovery:
     supported: true
 
@@ -84,7 +84,7 @@ features:
 
   hardware_wallet_support:
     supported: false
-    reason: "The Ed25519 key is generated in the browser and held in an encrypted vault; hardware signing devices are not supported."
+    reason: "Hardware signing devices are not supported."
     proof: null
     verified_by: []
 
