@@ -15,7 +15,7 @@ Last updated: 2026-10-23
 > party ID.
 
 - Transaction update ID(s): `1220508221c40904a758ad02d2ca81b97c9367e2b8b9272aae8f366e95a98a32f25a` (direct receive of 5.00 CC, 23 Oct 2026 11:50) — full ID via **View on Explorer** in the wallet
-- Party ID(s): `cauri-sparrow::1220967b5c57730773375a12fef6982ef86142fe61ba94b00c4534f20a7f71ac810d`, counterparty `cauri-nectar::122028...087848`
+- Party ID(s): `cauri-sparrow::1220967b5c57730773375a12fef6982ef86142fe61ba94b00c4534f20a7f71ac810d`, counterparty `cauri-nectar::12202830409b756060ca52b3950c683c4da6ec976249bd03eb045197e74f2d087848`
 - Explorer link(s): https://ccview.io/updates/1220508221c40904a758ad02d2ca81b97c9367e2b8b9272aae8f366e95a98a32f25a/ — the party and its other transfers are public on https://ccview.io, search `cauri-sparrow`
 - Screenshot(s) / video:
   - ![activity](./cauri-self-attestation-images/cc_support-01-activity-sent-and-received.png) — activity list showing CC both sent and received
@@ -36,7 +36,7 @@ Last updated: 2026-10-23
 > each.
 
 - Transaction update ID(s): `12207179c343628be57eb323653953b0cdd2b1a1008088d68c8e31aa11401ee90928` — the settling transaction, once the recipient accepted (23 Oct 2026 11:42, type `OFFER`). The sender and the recipient both record this same ID
-- Party ID(s): sender `cauri-sparrow::1220967b5c57730773375a12fef6982ef86142fe61ba94b00c4534f20a7f71ac810d`, recipient `cauri-sparrow-2::1220514f1f60d7514b43a7193b0cc...c23c7e`
+- Party ID(s): sender `cauri-sparrow::1220967b5c57730773375a12fef6982ef86142fe61ba94b00c4534f20a7f71ac810d`, recipient `cauri-sparrow-2::1220514f1f60d7514b43a7193b0cc283c8d1bf997633fe173968da9e047cb9c23c7e`
 - Explorer link(s): https://ccview.io/updates/12207179c343628be57eb323653953b0cdd2b1a1008088d68c8e31aa11401ee90928/
 - Screenshot(s) / video:
   - ![compose](./cauri-self-attestation-images/two_step_cc_transfers-01-compose-offer.png) — the wallet states `Direct transfer is unavailable for this recipient`, so the transfer becomes an offer
@@ -59,7 +59,7 @@ Last updated: 2026-10-23
 > and optionally provide screenshots of the holding, transfer, and party ID.
 
 - Transaction update ID(s): `1220508221c40904a758ad02d2ca81b97c9367e2b8b9272aae8f366e95a98a32f25a` (23 Oct 2026 11:50, type `DIRECT`) — full ID via **View on Explorer**
-- Party ID(s): sender `cauri-sparrow::1220967b5c57730773375a12fef6982ef86142fe61ba94b00c4534f20a7f71ac810d`, recipient `cauri-nectar::122028...087848`
+- Party ID(s): sender `cauri-sparrow::1220967b5c57730773375a12fef6982ef86142fe61ba94b00c4534f20a7f71ac810d`, recipient `cauri-nectar::12202830409b756060ca52b3950c683c4da6ec976249bd03eb045197e74f2d087848`
 - Explorer link(s): https://ccview.io/updates/1220508221c40904a758ad02d2ca81b97c9367e2b8b9272aae8f366e95a98a32f25a/
 - Screenshot(s) / video:
   - ![compose](./cauri-self-attestation-images/preapprovals-01-compose-no-offer-notice.png) — no offer notice, unlike the same screen for a party without a pre-approval
@@ -78,10 +78,11 @@ Last updated: 2026-10-23
 > screenshots of the holding, transfer, and party ID.
 
 - Transaction update ID(s): `1220fe1bfb23749440cc7703cb78653e9de18ce50a648b14d481d071ff77547ffecb` (1.00 USDCx received and settled, 23 Oct 2026 12:30, type `OFFER`) — full ID via **View on Explorer**
-- Party ID(s): sender `cauri-sparrow::1220967b5c57730773375a12fef6982ef86142fe61ba94b00c4534f20a7f71ac810d`, recipient `cauri-sparrow-2::1220514f1f60d7514b43a7193b0cc...c23c7e`
+- Party ID(s): sender `cauri-sparrow::1220967b5c57730773375a12fef6982ef86142fe61ba94b00c4534f20a7f71ac810d`, recipient `cauri-sparrow-2::1220514f1f60d7514b43a7193b0cc283c8d1bf997633fe173968da9e047cb9c23c7e`
 - Explorer link(s): https://ccview.io/updates/1220fe1bfb23749440cc7703cb78653e9de18ce50a648b14d481d071ff77547ffecb/
 - Screenshot(s) / video:
   - ![portfolio](./cauri-self-attestation-images/assets_supported-01-portfolio-eight-assets.png) — the portfolio holds Canton Coin plus seven CIP-0056 tokens from separate registries, each shown by the symbol its registry publishes
+  - ![manage assets](./cauri-self-attestation-images/assets_supported-02-manage-assets-verified-list.png) — Manage Assets, the list of assets verified by Cauri (Canton Coin plus ten CIP-0056 tokens)
   - ![compose](./cauri-self-attestation-images/cip_0056_transfer-01-compose-usdcx.png) — sending USDCx, a non-CC CIP-0056 token, with its own balance and locked/available split
   - ![review](./cauri-self-attestation-images/cip_0056_transfer-02-review-usdcx-offer.png) — review showing the asset as USDCx
   - ![created](./cauri-self-attestation-images/cip_0056_transfer-03-offer-created.png) — offer created, awaiting the recipient

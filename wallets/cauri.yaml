@@ -53,9 +53,19 @@ features:
     verified_by: []
 
   # Party Specific
-  key_generation_method: "WebAuthn / passkey (Ed25519 via platform authenticator)"
+  key_generation_method: "BIP-39 mnemonic generated in the browser; Ed25519 key from the first 32 bytes of the seed; seed encrypted at rest under a key derived from the passkey (WebAuthn PRF)"
   key_recovery:
     supported: true
+
+  social_recovery:
+    supported: false
+    reason: "Recovery is by recovery phrase only; no guardian or contact-based recovery."
+
+  distributed_parties:
+    supported: false
+    reason: "Each account is a single-signer external party."
+    proof: null
+    verified_by: []
 
   # Network Relevant Features
   utxo_merge_delegation:
@@ -63,10 +73,31 @@ features:
     proof: proofs/cauri/cauri-self-attestation.md#utxo-merge-delegation-contract-enabled-utxo_merge_delegation
     verified_by: []
 
+  # Transaction Signing
+  policy_workflows:
+    supported: false
+    reason: "No approval-policy engine; the wallet owner approves each transaction."
+
+  threshold_signature_scheme:
+    supported: false
+    reason: "Single-key signing (Ed25519); no MPC or threshold scheme."
+
+  hardware_wallet_support:
+    supported: false
+    reason: "The Ed25519 key is generated in the browser and held in an encrypted vault; hardware signing devices are not supported."
+    proof: null
+    verified_by: []
+
   # Wallet Capabilities
+  tokenization:
+    supported: false
+    reason: "The wallet holds and moves tokens; it does not issue or tokenize assets."
+    proof: null
+    verified_by: []
+
   clear_signing:
     supported: true
     proof: proofs/cauri/cauri-self-attestation.md#clear-signing-clear_signing
     verified_by: []
-  assets_supported: ["CC", "CBTC", "BETH", "USDCx", "HANDL", "EDELx", "cETH", "TRKXRWA"]
+  assets_supported: ["CC", "CBTC", "BETH", "USDCx", "HANDL", "EDELx", "cETH", "trUSD", "strUSD", "JOSE", "CHYPE"]
   languages_supported: ["English"]
